@@ -1,22 +1,8 @@
 # Arcane DevOps Project
 
-A small but production-minded **Flask REST API** backed by **MongoDB**, exposing full
-**CRUD** over a collection of *Hextech items* (an Arcane-themed sample domain).
-Built to show clean app structure, automated tests, config-by-env, and CI.
-
 ![CI](https://github.com/Lydia-meftah/Arcane-DevOps-Project/actions/workflows/ci.yml/badge.svg)
 
-**Author:** Lydia Meftah - MSc Data Engineering & Applied AI (DSTI)
-
-## What this project demonstrates
-- REST API design with Flask (full CRUD + a `/health` endpoint)
-- Talking to a NoSQL store (MongoDB) from Python via PyMongo
-- Configuration by environment variable (`MONGO_URI`) - local or container
-- Automated unit tests (`unittest`)
-- Continuous integration on every push / PR (GitHub Actions)
-
-## Tech stack
-Python - Flask - MongoDB - PyMongo - unittest - Docker (MongoDB) - GitHub Actions
+A small Flask API with MongoDB that manages a list of Hextech items, from the series Arcane. It has unit tests that run on GitHub Actions.
 
 ## Project structure
 ```
